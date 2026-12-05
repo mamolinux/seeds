@@ -55,6 +55,7 @@ Desktop Experience:
  * (ubuntu-insights)
  * (systemd-oomd)
  * (hwctl) [amd64] # As used by Ubuntu Pro (LP: #2072561)
+ * snap:hwctl [amd64] # As used by Gnome Control Center (LP: #2156756)
 
 = Desktop apps =
 
@@ -89,6 +90,7 @@ We use many GNOME applications as part of our desktop user interface. Rather tha
  * (gnome-power-manager)
  * (gnome-font-viewer)
  * (synapse)
+ * (sysprof)
  * (system-monitoring-center)
  * (theme-manager)
  * (vlc)
@@ -100,17 +102,19 @@ We use many GNOME applications as part of our desktop user interface. Rather tha
  * (libglib2.0-bin)     # mostly used as xdg-open backend (gio open)
  * (appstream)          # required by snap:snap-store for appstream cache
  * (apt-config-icons-hidpi)   # required by snap:snap-store for apt icons
+ * (gamemode)
  * (wsdd)   # Discovery of Samba hosts, exposed through gvfs
 
  Desktop snaps: these also exist in ubuntu-release-upgrader's DistUpgradeQuirks.py for users who upgrade.
- * snap:firefox
- * snap:gnome-42-2204
+ * snap:firefox [!riscv64]
+ * snap:gnome-46-2404
+ * snap:mesa-2404
  * snap:gtk-common-themes
- * snap:snap-store=2/stable/ubuntu-25.10
+ * snap:snap-store=2/stable/ubuntu-26.04 [!riscv64]
  * snap:snapd-desktop-integration
- * snap:firmware-updater=1/stable/ubuntu-25.10 [amd64]
- * snap:prompting-client=1/stable/ubuntu-25.10
- * snap:desktop-security-center=1/stable/ubuntu-25.10
+ * snap:firmware-updater=1/stable/ubuntu-26.04 [amd64]
+ * snap:prompting-client=1/stable/ubuntu-26.04 [!riscv64]
+ * snap:desktop-security-center=1/stable/ubuntu-26.04 [!riscv64]
 
 We use gnupg's pinentry support as of wily, instead of gnome-keyring as before.
 

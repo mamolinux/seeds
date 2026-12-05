@@ -9,8 +9,9 @@ Task-Seeds: live-common desktop-default-languages
 
 == The Ubuntu live installer ==
 
- * snap:ubuntu-desktop-bootstrap/classic=25.10/stable
+ * snap:ubuntu-desktop-bootstrap/classic=26.04/stable/ubuntu-26.04.1
  * cryptsetup
+ * cryptsetup-initramfs
 
 == Input methods ==
 

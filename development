@@ -18,12 +18,26 @@ Moved from desktop:
 Extra GCC packages
 
  * g++-multilib  # seed it directly until changing the defaults
+ * g++-for-host
  * g++-for-build
  * gfortran-for-host
  * gfortran-for-build
- * g++-for-host
  * cpp-doc
  * gcc-doc
+ * libstdc++-15-dev-amd64-cross		# needed for component mismatches, e.g.
+ * libstdc++-15-dev-arm64-cross		# g++-15-x86-64-linux-gnu binary built
+ * libstdc++-15-dev-amdhf-cross		# from different sources
+ * libstdc++-15-dev-i386-cross
+ * libstdc++-15-dev-ppc64el-cross
+ * libstdc++-15-dev-riscv64-cross
+ * libstdc++-15-dev-s390x-cross
+ * libgfortran-15-dev-amd64-cross
+ * libgfortran-15-dev-arm64-cross
+ * libgfortran-15-dev-armhf-cross
+ * libgfortran-15-dev-i386-cross
+ * libgfortran-15-dev-ppc64el-cross
+ * libgfortran-15-dev-riscv64-cross
+ * libgfortran-15-dev-s390x-cross
 
 Ability to cleanly build packages
 
@@ -43,4 +57,5 @@ Additional supported languages
  * golang
  * rustc
  * cargo
- * dotnet8  # MIR (LP: #2060056)
+ * dotnet8   # MIR (LP: #2060056)
+ * dotnet10  # MIR (LP: #2134482)

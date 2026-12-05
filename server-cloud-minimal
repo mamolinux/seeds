@@ -9,10 +9,10 @@ and minimal Ubuntu cloud.
  * apport
  * apt
  * cloud-init
+ * curl # Not strictly needed, but kept as it used to be in due to pollinate (LP: #2162040)
  * dbus
  * flash-kernel [riscv64]  # DTB upgrades when booting via grub
  * netbase
- * pollinate
  * s390-tools [s390x]
  * snapd
  * sudo
@@ -23,6 +23,7 @@ and minimal Ubuntu cloud.
  * udev
  * ubuntu-release-upgrader-core
  * unminimize
+ * xxd  # Not strictly needed, but kept as it used to be in due to pollinate (LP: #2164946)
 
 == Block device / filesystem tools ==
 

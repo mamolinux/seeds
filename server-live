@@ -5,7 +5,7 @@ Task-Extended-Description: This task provides the extra packages installed on th
  * casper
  * openssh-server
  * nvme-cli
- * snap:subiquity/classic=25.10/stable
+ * snap:subiquity/classic=26.04/stable/ubuntu-26.04.1
  * s390-tools-zkey [s390x]
 
 == ARM64 Devices ==

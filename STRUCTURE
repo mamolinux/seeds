@@ -1,5 +1,5 @@
-include platform.questing
-include seeds.questing/languages
+include platform.resolute
+include seeds.resolute/languages
 desktop: desktop-minimal desktop-common
 desktop-minimal: desktop-common
 desktop-full: desktop desktop-minimal desktop-common
