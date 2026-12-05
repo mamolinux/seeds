@@ -25,8 +25,7 @@ Basic network services, VPN and Windows integration.
  * (network-manager-config-connectivity-ubuntu)
  * (network-manager-pptp-gnome)
  * (network-manager-openvpn-gnome)
- * (libproxy1-plugin-gsettings)
- * (libproxy1-plugin-networkmanager)
+ * (libproxy1v5)
 
 = GUI infrastructure =
 
@@ -171,7 +170,6 @@ Accessibility tools:
  * (gnome-accessibility-themes)
  * (brltty)
  * (xcursor-themes)
- * (mousetweaks)
  * at-spi2-core
  * libatk-adaptor
 
@@ -195,5 +193,5 @@ the target install to finish setup on first boot
 = Other =
 
  * mamolinux-gnome-minimal # metapackage for everything here
- * (libwmf0.2-7-gtk) # provides a gdk-pixbuf loader for WMF images
+ * (libwmf-0.2-7-gtk) # provides a gdk-pixbuf loader for WMF images
  * (dracut) # ISO builds currently break if this is not part of the base layer
